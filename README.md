@@ -1,9 +1,5 @@
 # SpaceCA
 
-> [!abstract] Quick Nav
-> [[#Folder Structure]] · [[#Security]] · [[#Data Coverage]] · [[#Glossary]] · [[#External Sources]] · [[#Related Docs]]
-
----
 
 ## Folder Structure
 
@@ -88,8 +84,3 @@ SpaceCA does not include rarely accessed data such as Education, Navigation, or 
 
 ---
 
-## Related Docs
-
-- [[SpaceCA API-Contract]]
-- [[SpaceCA Database Schema]]
-- [[SpaceCA Progress Tracker]]
