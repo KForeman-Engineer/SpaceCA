@@ -17,7 +17,7 @@ SpaceCA uses a token system. How you get a token depends on where the API is run
 
 | Environment | How tokens are created | Expiry |
 | --- | --- | --- |
-| **Local** | Run `fastapi dev main.py --token` on your local machine | Do not expire by default |
+| **Local** | Run `python main.py --token` from `src/` on your local machine | Do not expire by default |
 | **Deployed** | Created for a registered user after login | Renewed based on user preference (default: one week) |
 
 ### Sending the Token
